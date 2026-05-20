@@ -1,0 +1,4 @@
+.DS_Store
+Thumbs.db
+# Descomenta la siguiente línea si NO quieres respaldar fotos/audios en Git:
+# media/
