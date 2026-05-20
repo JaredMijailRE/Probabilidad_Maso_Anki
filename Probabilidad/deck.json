@@ -1,0 +1,271 @@
+{
+    "__type__": "Deck",
+    "children": [],
+    "crowdanki_uuid": "00c1c4de-5499-11f1-8ecd-00e04c6804e5",
+    "deck_config_uuid": "00c1caf6-5499-11f1-8ecd-00e04c6804e5",
+    "deck_configurations": [
+        {
+            "__type__": "DeckConfig",
+            "answerAction": 0,
+            "autoplay": true,
+            "buryInterdayLearning": false,
+            "crowdanki_uuid": "00c1caf6-5499-11f1-8ecd-00e04c6804e5",
+            "desiredRetention": 0.9,
+            "dyn": false,
+            "easyDaysPercentages": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "fsrsParams5": [],
+            "fsrsParams6": [],
+            "fsrsWeights": [],
+            "ignoreRevlogsBeforeDate": "",
+            "interdayLearningMix": 0,
+            "lapse": {
+                "delays": [
+                    10.0
+                ],
+                "leechAction": 1,
+                "leechFails": 8,
+                "minInt": 1,
+                "mult": 0.0
+            },
+            "maxTaken": 60,
+            "name": "Default",
+            "new": {
+                "bury": false,
+                "delays": [
+                    1.0,
+                    10.0
+                ],
+                "initialFactor": 2500,
+                "ints": [
+                    1,
+                    4,
+                    0
+                ],
+                "order": 1,
+                "perDay": 20
+            },
+            "newGatherPriority": 0,
+            "newMix": 0,
+            "newPerDayMinimum": 0,
+            "newSortOrder": 0,
+            "questionAction": 0,
+            "replayq": true,
+            "rev": {
+                "bury": false,
+                "ease4": 1.3,
+                "hardFactor": 1.2,
+                "ivlFct": 1.0,
+                "maxIvl": 36500,
+                "perDay": 200
+            },
+            "reviewOrder": 0,
+            "secondsToShowAnswer": 0.0,
+            "secondsToShowQuestion": 0.0,
+            "sm2Retention": 0.9,
+            "stopTimerOnAnswer": false,
+            "timer": 0,
+            "waitForAudio": true,
+            "weightSearch": ""
+        }
+    ],
+    "desc": "",
+    "desiredRetention": null,
+    "dyn": 0,
+    "extendNew": 0,
+    "extendRev": 0,
+    "media_files": [],
+    "name": "Probabilidad",
+    "newLimit": null,
+    "newLimitToday": null,
+    "note_models": [
+        {
+            "__type__": "NoteModel",
+            "crowdanki_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "css": ".card {\n    font-family: arial;\n    font-size: 20px;\n    line-height: 1.5;\n    text-align: center;\n    color: black;\n    background-color: white;\n}\n",
+            "flds": [
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": -2792746146619129529,
+                    "name": "Front",
+                    "ord": 0,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                },
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": -3283095291688416243,
+                    "name": "Back",
+                    "ord": 1,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                }
+            ],
+            "latexPost": "\\end{document}",
+            "latexPre": "\\documentclass[12pt]{article}\n\\special{papersize=3in,5in}\n\\usepackage[utf8]{inputenc}\n\\usepackage{amssymb,amsmath}\n\\pagestyle{empty}\n\\setlength{\\parindent}{0in}\n\\begin{document}\n",
+            "latexsvg": false,
+            "name": "Basic",
+            "originalStockKind": 1,
+            "req": [
+                [
+                    0,
+                    "any",
+                    [
+                        0
+                    ]
+                ]
+            ],
+            "sortf": 0,
+            "tmpls": [
+                {
+                    "afmt": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Back}}",
+                    "bafmt": "",
+                    "bfont": "",
+                    "bqfmt": "",
+                    "bsize": 0,
+                    "did": null,
+                    "id": 64414028078865932,
+                    "name": "Card 1",
+                    "ord": 0,
+                    "qfmt": "{{Front}}"
+                }
+            ],
+            "type": 0
+        }
+    ],
+    "notes": [
+        {
+            "__type__": "Note",
+            "fields": [
+                "Def. Ley Probabilidad Total",
+                "\\[ P(A) = \\sum_{i=1}^{n} P(A \\mid B_i) P(B_i) \\]"
+            ],
+            "guid": "si&%`=wwZH",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Teorema de la Probabilidad Total: Fórmula y Suposiciones.",
+                "Suposiciones:<br>&nbsp; 1. \\( \\{B_1, B_2, \\dots, B_n\\} \\) es una partición de \\(\\Omega\\) <br>(mutuamente excluyentes: \\(B_i \\cap B_j = \\emptyset\\) y exhaustivos: \\(\\bigcup B_i = \\Omega\\)).<br><br>&nbsp; 2. \\( P(B_i) &gt; 0 \\) para todo \\( i \\).<br><br>Fórmula:<br>\\[ P(A) = \\sum_{i=1}^{n} P(A \\mid B_i) P(B_i) \\]"
+            ],
+            "guid": "ux4inBz.Gs",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Teorema de Bayes: Fórmula y Suposiciones.",
+                "Suposiciones:<br>&nbsp; 1. \\( \\{B_1, \\dots, B_n\\} \\) es una partición de \\(\\Omega\\).<br>&nbsp; 2. \\( P(A) &gt; 0 \\) y \\( P(B_k) &gt; 0 \\).<br><br>Fórmula:<br>\\[ P(B_k \\mid A) = \\frac{P(A \\mid B_k) P(B_k)}{\\sum_{i=1}^{n} P(A \\mid B_i) P(B_i)} \\]"
+            ],
+            "guid": "i:G-{|KG*2",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Independencia de eventos: Definición y Condición.",
+                "Definición: La ocurrencia de uno no altera la probabilidad del otro.<br>Suposición básica:&nbsp;\\( A, B \\subset \\Omega \\).<br>Condición necesaria y suficiente:<br>\\[ P(A \\cap B) = P(A) \\cdot P(B) \\]<br>Si \\( P(B) &gt; 0 \\): Equivale a \\( P(A \\mid B) = P(A) \\)."
+            ],
+            "guid": "rZUGg(e7nN",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "FGM: Definición y Suposición de existencia.",
+                "Definición:&nbsp;\\[ M_X(t) = E[e^{tX}] \\]<br>Condición de existencia (Suposición): Debe existir un entorno abierto alrededor de cero. Es decir, existe \\( h &gt; 0 \\) tal que:<br>\\[ E[e^{tX}] &lt; \\infty \\quad \\forall t \\in (-h, h) \\]<br>Si no converge en un intervalo abierto alrededor de \\( t = 0 \\), la FGM no existe."
+            ],
+            "guid": "y7vVHlX.$|",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Función Característica: Definición y Existencia.",
+                "Definición: \\[ \\phi_X(t) = E[e^{itX}] \\quad (\\text{donde } i = \\sqrt{-1}) \\]<br>Condición de existencia (Suposición): Ninguna. Siempre existe y está definida para toda v.a. y todo \\( t \\in \\mathbb{R} \\).<br>Motivo: Como \\( |e^{itX}| = 1 \\), la integral/suma siempre es absolutamente convergente (\\( |\\phi_X(t)| \\le 1 \\))."
+            ],
+            "guid": "v`-Mvw{KLK",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "FGP: Definición y Suposición de existencia.",
+                "Suposición restrictiva: Solo para v.a. discretas con soporte en enteros no negativos (\\( X \\in \\{0, 1, 2, \\dots\\} \\)).<br>Definición:<br>\\[ G_X(s) = E[s^X] = \\sum_{x=0}^{\\infty} s^x P(X=x) \\]<br>Condición de existencia: Definida y converge absolutamente al menos para todo \\( s \\) en el disco cerrado de radio uno: \\( |s| \\le 1 \\) (ya que \\( G_X(1) = 1 \\))."
+            ],
+            "guid": "AJ6EP.]Xa;",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Definición de FMP y FDP (Suposiciones y propiedades).",
+                "FMP (Caso Discreto): \\( X \\) toma valores en un conjunto numerable.<br>&nbsp; \\( p_X(x) = P(X = x) \\)<br>&nbsp; Propiedades: \\( p_X(x) \\ge 0 \\) y \\(\\sum_x p_X(x) = 1\\)<br><br>FDP (Caso Continuo): \\( X \\) es una v.a. absolutamente continua.<br>&nbsp; No da probabilidades puntuales (\\( P(X=x)=0 \\)).<br>&nbsp; Propiedades: \\( f_X(x) \\ge 0 \\), \\(\\int_{-\\infty}^{\\infty} f_X(x)dx = 1\\) y:<br>\\[ P(a \\le X \\le b) = \\int_{a}^{b} f_X(x) dx \\]"
+            ],
+            "guid": "A@0$wpsYD`",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "FDA (\\(F_X(x)\\)): Definición formal y Propiedades.",
+                "Definición: Válida para cualquier tipo de v.a. (discreta o continua):<br>\\[ F_X(x) = P(X \\le x) \\]<br>Propiedades obligatorias (Suposiciones del teorema de continuidad):<br>&nbsp; 1. No decreciente: si \\( x_1 &lt; x_2 \\implies F_X(x_1) \\le F_X(x_2) \\).<br>&nbsp; 2. Continua por la derecha: \\( \\lim_{h \\to 0^+} F_X(x+h) = F_X(x) \\).<br>&nbsp; 3. Límites: \\(\\lim_{x \\to -\\infty} F_X(x) = 0\\) y \\(\\lim_{x \\to \\infty} F_X(x) = 1\\)."
+            ],
+            "guid": "BL03<AK>y&",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Esperanza Matemática: Fórmulas y Suposición de existencia.",
+                "Fórmulas:<br>Discreta: \\( E[X] = \\sum x_i P(X = x_i) \\)<br>Continua: \\( E[X] = \\int_{-\\infty}^{\\infty} x f_X(x) dx \\)<br>Suposición crítica de existencia: Requiere <b>convergencia absoluta</b>. La esperanza existe si y solo si:<br>\\[ E[|X|] &lt; \\infty \\]<br>(Si \\(\\ E[|X|] = \\infty \\), la esperanza no está definida, como en la distribución de Cauchy)."
+            ],
+            "guid": "hDzv:urEK`",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Varianza: Definiciones y Suposición de existencia.",
+                "Definición formal: \\( \\text{Var}(X) = E[(X - E[X])^2] \\)<br>Fórmula operativa: \\( \\text{Var}(X) = E[X^2] - (E[X])^2 \\)<br>Suposiciones de existencia:<br>&nbsp; 1. Debe existir la media (\\( E[|X|] &lt; \\infty \\)).<br>&nbsp; 2. Debe existir el segundo momento de forma finita (\\( E[X^2] &lt; \\infty \\)).<br>Propiedad básica: \\( \\text{Var}(X) \\ge 0 \\)."
+            ],
+            "guid": "fCg)z~QcRR",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        }
+    ],
+    "reviewLimit": null,
+    "reviewLimitToday": null
+}
