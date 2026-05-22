@@ -1,0 +1,281 @@
+{
+    "__type__": "Deck",
+    "children": [],
+    "crowdanki_uuid": "ea549da6-5575-11f1-9af7-581122ce5313",
+    "deck_config_uuid": "ea54a21a-5575-11f1-9af7-581122ce5313",
+    "deck_configurations": [
+        {
+            "__type__": "DeckConfig",
+            "answerAction": 0,
+            "autoplay": true,
+            "buryInterdayLearning": false,
+            "crowdanki_uuid": "ea54a21a-5575-11f1-9af7-581122ce5313",
+            "desiredRetention": 0.9,
+            "dyn": false,
+            "easyDaysPercentages": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "fsrsParams5": [],
+            "fsrsParams6": [],
+            "fsrsWeights": [],
+            "ignoreRevlogsBeforeDate": "",
+            "interdayLearningMix": 0,
+            "lapse": {
+                "delays": [
+                    10.0
+                ],
+                "leechAction": 1,
+                "leechFails": 8,
+                "minInt": 1,
+                "mult": 0.0
+            },
+            "maxTaken": 60,
+            "name": "Default",
+            "new": {
+                "bury": false,
+                "delays": [
+                    1.0,
+                    10.0
+                ],
+                "initialFactor": 2500,
+                "ints": [
+                    1,
+                    4,
+                    0
+                ],
+                "order": 1,
+                "perDay": 20
+            },
+            "newGatherPriority": 0,
+            "newMix": 0,
+            "newPerDayMinimum": 0,
+            "newSortOrder": 0,
+            "questionAction": 0,
+            "replayq": true,
+            "rev": {
+                "bury": false,
+                "ease4": 1.3,
+                "hardFactor": 1.2,
+                "ivlFct": 1.0,
+                "maxIvl": 36500,
+                "perDay": 200
+            },
+            "reviewOrder": 0,
+            "secondsToShowAnswer": 0.0,
+            "secondsToShowQuestion": 0.0,
+            "sm2Retention": 0.9,
+            "stopTimerOnAnswer": false,
+            "timer": 0,
+            "waitForAudio": true,
+            "weightSearch": ""
+        }
+    ],
+    "desc": "",
+    "desiredRetention": null,
+    "dyn": 0,
+    "extendNew": 0,
+    "extendRev": 0,
+    "media_files": [],
+    "name": "Distribuciones",
+    "newLimit": null,
+    "newLimitToday": null,
+    "note_models": [
+        {
+            "__type__": "NoteModel",
+            "crowdanki_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "css": ".card {\n    font-family: arial;\n    font-size: 20px;\n    line-height: 1.5;\n    text-align: center;\n    color: black;\n    background-color: white;\n}\n",
+            "flds": [
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": -2792746146619129529,
+                    "name": "Front",
+                    "ord": 0,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                },
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": -3283095291688416243,
+                    "name": "Back",
+                    "ord": 1,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                }
+            ],
+            "latexPost": "\\end{document}",
+            "latexPre": "\\documentclass[12pt]{article}\n\\special{papersize=3in,5in}\n\\usepackage[utf8]{inputenc}\n\\usepackage{amssymb,amsmath}\n\\pagestyle{empty}\n\\setlength{\\parindent}{0in}\n\\begin{document}\n",
+            "latexsvg": false,
+            "name": "Basic-2f62a",
+            "originalStockKind": 1,
+            "req": [
+                [
+                    0,
+                    "any",
+                    [
+                        0
+                    ]
+                ]
+            ],
+            "sortf": 0,
+            "tmpls": [
+                {
+                    "afmt": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Back}}",
+                    "bafmt": "",
+                    "bfont": "",
+                    "bqfmt": "",
+                    "bsize": 0,
+                    "did": null,
+                    "id": 64414028078865932,
+                    "name": "Card 1",
+                    "ord": 0,
+                    "qfmt": "{{Front}}"
+                }
+            ],
+            "type": 0
+        }
+    ],
+    "notes": [
+        {
+            "__type__": "Note",
+            "fields": [
+                "Distribución Discreta Uniforme",
+                "Def: Variable \\(X\\) sobre conjunto finito \\(\\{x_1, \\dots, x_k\\}\\) con igual probabilidad.<br>FMP: \\(P(X = x_i) = \\frac{1}{k}\\) para \\(i \\in \\{1, \\dots, k\\}\\)."
+            ],
+            "guid": "y/-U,#cT|<",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Distribución de Bernoulli",
+                "Def: Experimento con éxito (1) con prob. \\(p\\) y fracaso (0) con \\(1-p\\).<br>FMP: \\(P(X = x) = p^x (1-p)^{1-x}\\) para \\(x \\in \\{0, 1\\}\\), \\(p \\in (0,1)\\)."
+            ],
+            "guid": "K:W:|_cWK5",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Distribución Binomial",
+                "Def: Número de éxitos en \\(n\\) ensayos independientes de Bernoulli con prob. fija \\(p\\).<br>FMP: \\(P(X = x) = \\binom{n}{x} p^x (1-p)^{n-x}\\) para \\(x \\in \\{0, 1, \\dots, n\\}\\)."
+            ],
+            "guid": "f45**Qmc|d",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Distribución Hipergeométrica",
+                "Def: Éxitos en muestra \\(n\\) tomada SIN reemplazo de población \\(N\\) con \\(M\\) éxitos.<br>FMP: \\(P(X = x) = \\frac{\\binom{M}{x}\\binom{N-M}{n-x}}{\\binom{N}{n}}\\) para \\(\\max(0, n-N+M) \\le x \\le \\min(n, M)\\)."
+            ],
+            "guid": "imyMwG8{jM",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Distribución de Poisson",
+                "Def: Número de eventos en intervalo continuo bajo tasa constante \\(\\lambda > 0\\).<br>FMP: \\(P(X = x) = \\frac{e^{-\\lambda} \\lambda^x}{x!}\\) para \\(x \\in \\{0, 1, 2, \\dots\\}\\)."
+            ],
+            "guid": "sy(h4(TS,$",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Distribución Geométrica",
+                "Def: Número de fracasos antes del primer éxito en ensayos independientes con prob. \\(p\\).<br>FMP: \\(P(X = x) = (1-p)^x p\\) para \\(x \\in \\{0, 1, 2, \\dots\\}\\)."
+            ],
+            "guid": "lpwQyGw^G&",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Distribución Binomial Negativa",
+                "Def: Fracasos necesarios para observar exactamente \\(r\\) éxitos en ensayos independientes con prob. \\(p\\).<br>FMP: \\(P(X = x) = \\binom{x+r-1}{x} p^r (1-p)^x\\) para \\(x \\in \\{0, 1, 2, \\dots\\}\\)."
+            ],
+            "guid": "M3fRxOenA5",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Distribución Uniforme Continua",
+                "Def: Variable acotada en \\([a, b]\\) con densidad equiprobable en todo el soporte.<br>FDP: \\(f(x) = \\frac{1}{b-a}\\) si \\(x \\in [a, b]\\); 0 en otro caso."
+            ],
+            "guid": "t#c]_*?lC_",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Distribución Normal",
+                "Def: Distribución simétrica definida por media \\(\\mu \\in \\mathbb{R}\\) y varianza \\(\\sigma^2 > 0\\).<br>FDP: \\(f(x) = \\frac{1}{\\sigma \\sqrt{2\\pi}} e^{-\\frac{1}{2}\\left(\\frac{x-\\mu}{\\sigma}\\right)^2}\\) para \\(-\\infty < x < \\infty\\)."
+            ],
+            "guid": "Nf?sp(7H%T",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Distribución Gamma",
+                "Def: Tiempos de espera de múltiples eventos. Forma \\(\\alpha > 0\\), escala \\(\\beta > 0\\).<br>FDP: \\(f(x) = \\frac{1}{\\beta^\\alpha \\Gamma(\\alpha)} x^{alpha-1} e^{-x/\\beta}\\) para \\(x > 0\\)."
+            ],
+            "guid": "jHkn`$3iK7",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Distribución Beta",
+                "Def: Continua en \\([0, 1]\\) para proporciones. Formas \\(\\alpha > 0\\), \\(\\beta > 0\\).<br>FDP: \\(f(x) = \\frac{1}{B(\\alpha, \\beta)} x^{\\alpha-1} (1-x)^{\\beta-1}\\) para \\(x \\in (0, 1)\\). \\(B(\\alpha,\\beta) = \\frac{\\Gamma(\\alpha)\\Gamma(\\beta)}{\\Gamma(\\alpha+\\beta)}\\)."
+            ],
+            "guid": "Q+F)eN@sd0",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "Distribución Weibull",
+                "Def: Usada en teoría de confiabilidad y tiempos de vida. Forma \\(\\alpha > 0\\), escala \\(\\beta > 0\\).<br>FDP: \\(f(x) = \\frac{\\alpha}{\\beta} \\left(\\frac{x}{\\beta}\\right)^{\\alpha-1} e^{-(x/\\beta)^\\alpha}\\) para \\(x \\ge 0\\)."
+            ],
+            "guid": "nH-Sm8gv@W",
+            "note_model_uuid": "00c1db7c-5499-11f1-8ecd-00e04c6804e5",
+            "tags": []
+        }
+    ],
+    "reviewLimit": null,
+    "reviewLimitToday": null
+}
